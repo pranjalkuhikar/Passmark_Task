@@ -1,0 +1,19 @@
+{
+  "Login with standard_user and secret_sauce": [
+    {
+      "tool": "fill_element",
+      "selector": "input[placeholder=\"Username\"]",
+      "text": "standard_user"
+    },
+    {
+      "tool": "fill_element",
+      "selector": "input[placeholder=\"Password\"]",
+      "text": "secret_sauce"
+    },
+    {
+      "tool": "click_element",
+      "selector": "input[type=\"submit\"]",
+      "text": ""
+    }
+  ]
+}
